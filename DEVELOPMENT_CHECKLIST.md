@@ -1,0 +1,20 @@
+- [ ] Install backend dependencies
+- [ ] Install frontend dependencies
+- [ ] Install mobile dependencies
+- [ ] Setup MongoDB
+- [ ] Configure environment variables
+- [ ] Test backend API
+- [ ] Test frontend pages
+- [ ] Test mobile screens
+- [ ] Implement authentication flow
+- [ ] Create loan request feature
+- [ ] Create lender offer feature
+- [ ] Implement matching algorithm
+- [ ] Add payment processing
+- [ ] Build chat feature
+- [ ] Add rating system
+- [ ] Create admin dashboard
+- [ ] Setup testing
+- [ ] Deploy to staging
+- [ ] Final testing & QA
+- [ ] Deploy to production
